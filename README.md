@@ -1,39 +1,44 @@
 # ASUMASNAM
 
-**An operator-controlled market decision-support and research platform.**
+**Financial AI Engineering & Research**
 
-ASUMASNAM turns structured market evidence into deterministic decision lifecycles, selected-contract monitoring, and auditable notifications. Built and operated under the constraints of a local Windows deployment, it demonstrates the engineering behind external integrations, bounded AI assistance, durable background work, and incident recovery.
+ASUMASNAM began with market intelligence developed in Pine Script and evolved into a governed, cloud-based financial operating system.
 
-**AI proposes; deterministic code enforces; the operator decides. Broker and options execution are disabled.**
+Built around real financial operations, our work connects quantitative research, artificial intelligence and reliable execution. We develop infrastructure that helps agents act on trustworthy evidence while keeping critical decisions within explicit business boundaries.
 
-This public portfolio explains the production architecture and provides an independent, runnable engineering example. The private application, trading rules, configuration, and operational data are excluded.
+## What we build
 
-## Two workflows
+- **MCP and last-mile reliability** — connecting AI agents to external capabilities, with durable work ownership, evidence freshness and recovery.
+- **Governed autonomy** — deterministic controls, bounded execution authority and qualified software releases.
+- **Quantitative research** — historical simulation, reproducible experiments and hypothesis testing.
+- **Adversarial engineering** — independent reviewers challenge implementations before changes reach production.
+- **Cross-agent collaboration** — shared evidence and accountable decisions across engineering environments.
 
-**[XSP decision support](docs/DEMO_WALKTHROUGH.md)** follows validated AMEX:SPY evidence through setup qualification, exact contract selection, economic monitoring, risk guidance, and terminal closure. A later setup must qualify independently after the previous ownership is released. A reference quote records a decision basis; it is not an executed fill.
+## Explore and contribute
 
-**[Stock Scout research](docs/STOCK_SCOUT_WALKTHROUGH.md)** starts with readiness checks and a frozen candidate snapshot called the Anchor. Advisory ranking stays within that snapshot; native validation admits the selected research universe. Authorized option research then persists contract context and monitors quotes. Later observations cannot silently rewrite the frozen basis.
+Start with our [runnable reliability example](reference/README.md), which demonstrates durable event custody and conservative recovery using Python and SQLite. The accompanying [engineering case study](docs/PRODUCTION_RELIABILITY.md) explains the underlying operational problem.
 
-## Architecture
+We welcome engineers and researchers interested in financial AI, MCP, reliable autonomous workflows and system assurance. Our goal is to share useful, independently testable solutions to real engineering problems.
 
-![Structured evidence, deterministic workflows, durable delivery, and audit-only recovery](assets/diagrams/production-architecture.svg)
+<details>
+<summary>Engineering evolution and historical evidence</summary>
 
-[Architecture and authority map](docs/ARCHITECTURE.md) · [Editable Mermaid source](assets/diagrams/production-architecture.mmd)
+### From market signals to autonomous infrastructure
 
-Production stack: Python, SQLite, structured webhook ingress, bounded background workers, a Streamlit operator interface, read-only market-data integrations, and Telegram communication.
+The early system transformed structured market signals into deterministic decision lifecycles and contract monitoring. Subsequent development introduced quantitative simulation, custom MCP infrastructure, cloud-based coordination, independent observation and governed release controls.
 
-## Engineering evidence
+By December 2026, the private operating system had transitioned to cloud infrastructure. Its governed release process had been activated and verified following a readback-only deployment recovery. This establishes a documented operational milestone, not a claim that every future release will be intervention-free.
 
-- **Durable work:** persisted evidence, downstream job custody, evaluation, and delivery are separate obligations. The [reliability case study](docs/PRODUCTION_RELIABILITY.md) explains how reconciliation repairs custody without replaying historical trading actions.
-- **Explicit uncertainty:** conditional ownership, duplicate suppression, terminal boundaries, and uncertain-send handling prevent unsupported retries. Run the [educational SQLite outbox example](reference/README.md) locally with Python and no third-party dependencies.
-- **Release discipline:** reviewed source identity, installation verification, fault-oriented tests, and natural production observations are tracked separately. AI-assisted engineering is assessed through reviewed changes and validation evidence, not model-generated confidence.
+### October engineering archive
 
-## Status and limits
+The [earlier repository snapshot](https://github.com/drashadm/xsp-trading-copilot/tree/7bb9fe135d610dcd9c2f295c75da8c5a25585e86) preserves the earlier local architecture, operator-controlled workflows and their limitations. The [historical evidence register](docs/PUBLIC_PROOF_RELEASE.md) distinguishes observed production behavior from tests, illustrations and planned work.
 
-The [evidence register, reviewed October 24, 2026](docs/PUBLIC_PROOF_RELEASE.md), separates deployed capabilities, observed production paths, inspected tests, historical illustrations, and planned work. October observations include sequential XSP generations and complete custody for a bounded persisted Stock cohort. They also retain an ambiguous delivery, source gaps, recurring SQLite admission contention, and missing research terminal quotes.
+Explore the historical [architecture](docs/ARCHITECTURE.md), [XSP workflow](docs/DEMO_WALKTHROUGH.md), [Stock Scout workflow](docs/STOCK_SCOUT_WALKTHROUGH.md), and [observability notes](docs/OBSERVABILITY.md).
 
-Provider acknowledgement does not prove device display. Sampled MFE/MAE describes quote excursions, not realized P&L. Reconciliation cannot recover requests that never reached storage. Existing [screenshots](assets/screenshots/README.md) are historical illustrations.
+</details>
 
-Intraday Stock Scout discovery, a public read-only MCP service, and cloud migration remain roadmap items. Current acceptance of older X-posting and replay claims has not been re-established.
+## Scope
 
-[Observability](docs/OBSERVABILITY.md) · [Synthetic examples](examples/README.md) · [Safety and limitations](docs/SAFETY_AND_LIMITATIONS.md) · [Broker boundary](docs/BROKER_SAFETY_BOUNDARY.md) · [Disclaimer](DISCLAIMER.md)
+This repository shares selected engineering patterns and independent reference implementations. The private operating system, proprietary financial strategies, credentials and operational records remain private. Historical examples reflect their original deployment boundaries; they do not connect to live brokerage services. Engineering qualification and production operation are distinct from demonstrated investment profitability.
+
+[Safety and limitations](docs/SAFETY_AND_LIMITATIONS.md) · [Disclaimer](DISCLAIMER.md)
