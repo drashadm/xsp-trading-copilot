@@ -8,7 +8,7 @@ Built around real financial operations, our work connects quantitative research,
 
 ## What we build
 
-- **MCP and last-mile reliability** — connecting AI agents to external capabilities, with durable work ownership, evidence freshness and recovery.
+- **MCP and operational reliability** — connecting AI agents to external capabilities, with durable work ownership, evidence freshness and recovery.
 - **Governed autonomy** — deterministic controls, bounded execution authority and qualified software releases.
 - **Quantitative research** — historical simulation, reproducible experiments and hypothesis testing.
 - **Adversarial engineering** — independent reviewers challenge implementations before changes reach production.
@@ -24,6 +24,12 @@ We welcome engineers and researchers interested in financial AI, MCP, reliable a
 
 <details>
 <summary>Engineering evolution and historical evidence</summary>
+
+### More engineering stories
+
+- [The last mile of financial AI](docs/LAST_MILE_DISCOVERY.md) — three economic discovery problems.
+- [Building a financial research laboratory](docs/FINANCIAL_RESEARCH_LAB.md) — simulation and hypothesis testing.
+- [Making AI challenge AI](docs/ADVERSARIAL_ENGINEERING.md) — independent review in our engineering workflow.
 
 ### From market signals to autonomous infrastructure
 
