@@ -16,7 +16,9 @@ Built around real financial operations, our work connects quantitative research,
 
 ## Explore and contribute
 
-Start with our [runnable reliability example](reference/README.md), which demonstrates durable event custody and conservative recovery using Python and SQLite. The accompanying [engineering case study](docs/PRODUCTION_RELIABILITY.md) explains the underlying operational problem.
+**Start here:** [From Pine Script to autonomous financial AI](docs/FINANCIAL_AI_JOURNEY.md) · [Why we built our own MCP infrastructure](docs/MCP_LAST_MILE.md).
+
+Try our [runnable reliability example](reference/README.md), which demonstrates durable event custody and conservative recovery using Python and SQLite. The accompanying [engineering case study](docs/PRODUCTION_RELIABILITY.md) explains the underlying operational problem.
 
 We welcome engineers and researchers interested in financial AI, MCP, reliable autonomous workflows and system assurance. Our goal is to share useful, independently testable solutions to real engineering problems.
 
