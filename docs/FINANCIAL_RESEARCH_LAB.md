@@ -1,29 +1,31 @@
 # Building a financial research laboratory
 
-A financial system needs more than an attractive idea. We wanted a way to investigate our own economic assumptions before exposing real capital to them.
+We built a simulator at ASUMASNAM to challenge financial ideas before committing real capital to them. Some of its most useful findings came when the research disagreed with us.
 
-That led us to build a forward simulation laboratory around historical market and options evidence.
+## More than a backtest
 
-## Why we built it
+A financial decision must be evaluated using what the system could have known at the time, not what became obvious afterward.
 
-Ordinary historical analysis can make a strategy look more convincing than it really is. A simulator needs to respect what the system could have known at the time, how execution might have occurred and how decisions affect the capital available for subsequent opportunities.
+Our forward simulation laboratory delivers historical evidence chronologically, models execution under explicit assumptions and maintains consistent capital accounting. Preserved baselines make competing approaches reproducible.
 
-Our research infrastructure delivers evidence in chronological order, models execution under explicit assumptions and records deterministic accounting. Preserved baselines allow competing approaches to be evaluated consistently.
+One November 2026 research campaign covered 80 historical sessions, 519 pinned options-evidence files and 1,360 reproduced session-scenario cells. These describe different aspects of the same research effort, not additional trades or independent sessions.
 
-## When the research disagreed with us
+## When winning more meant earning less
 
-One of our most interesting investigations concerned profit-taking. Several approaches that appeared sensible in isolation reduced modeled profitability when compared with our existing baseline.
+Profit-taking gave us a particularly revealing example.
 
-Rather than discard those results, we used them to reconsider the problem: how could we protect gains while preserving the possibility of exceptional opportunities?
+Some approaches increased the frequency of modeled winning trades while reducing overall modeled profitability. They captured gains earlier but sacrificed the exceptional opportunities that contributed substantially to the baseline results.
 
-This helped frame further research into economic response and the behavior of profitable positions.
+The research challenged our definition of improvement. A higher win rate alone was insufficient; we needed to consider the economic behavior of the entire decision lifecycle.
 
-## What other builders can learn
+Rather than continue optimizing the same targets, we reconsidered the underlying problem. This helped shape our subsequent research into profit retention and exceptional-opportunity preservation.
 
-The value of simulation is not just the ability to process more data. It is the ability to challenge a hypothesis under controlled conditions and retain the evidence when the answer is unfavorable.
+## What other builders can take away
 
-For AI-enabled financial workflows, the same principle applies to evaluating a decision policy before giving it operational authority.
+A useful research environment should make it possible to reject an attractive hypothesis, reproduce the result and preserve unfavorable evidence.
 
-Our research infrastructure supports reproducible experimentation; simulated results remain dependent on data quality and execution assumptions and do not establish realized profitability.
+Historical findings also need fresh validation: repeatedly tuning a policy against the same evidence does not establish that it will generalize.
+
+For financial AI builders, simulation offers a way to challenge decision policies before giving them operational authority. Its findings remain dependent on data quality and execution assumptions; modeled performance does not establish realized profitability.
 
 [Our three economic discovery problems](LAST_MILE_DISCOVERY.md) · [Engineering journey](FINANCIAL_AI_JOURNEY.md)
