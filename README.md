@@ -8,7 +8,7 @@ Built around real financial operations, our work connects quantitative research,
 
 ## What we build
 
-- **MCP and last-mile reliability** — connecting AI agents to external capabilities, with durable work ownership, evidence freshness and recovery.
+- **MCP and operational reliability** — connecting AI agents to external capabilities, with durable work ownership, evidence freshness and recovery.
 - **Governed autonomy** — deterministic controls, bounded execution authority and qualified software releases.
 - **Quantitative research** — historical simulation, reproducible experiments and hypothesis testing.
 - **Adversarial engineering** — independent reviewers challenge implementations before changes reach production.
@@ -16,12 +16,20 @@ Built around real financial operations, our work connects quantitative research,
 
 ## Explore and contribute
 
-Start with our [runnable reliability example](reference/README.md), which demonstrates durable event custody and conservative recovery using Python and SQLite. The accompanying [engineering case study](docs/PRODUCTION_RELIABILITY.md) explains the underlying operational problem.
+**Start here:** [From Pine Script to autonomous financial AI](docs/FINANCIAL_AI_JOURNEY.md) · [Why we built our own MCP infrastructure](docs/MCP_LAST_MILE.md).
+
+Try our [runnable reliability example](reference/README.md), which demonstrates durable event custody and conservative recovery using Python and SQLite. The accompanying [engineering case study](docs/PRODUCTION_RELIABILITY.md) explains the underlying operational problem.
 
 We welcome engineers and researchers interested in financial AI, MCP, reliable autonomous workflows and system assurance. Our goal is to share useful, independently testable solutions to real engineering problems.
 
 <details>
 <summary>Engineering evolution and historical evidence</summary>
+
+### More engineering stories
+
+- [The last mile of financial AI](docs/LAST_MILE_DISCOVERY.md) — three economic discovery problems.
+- [Building a financial research laboratory](docs/FINANCIAL_RESEARCH_LAB.md) — simulation and hypothesis testing.
+- [Making AI challenge AI](docs/ADVERSARIAL_ENGINEERING.md) — independent review in our engineering workflow.
 
 ### From market signals to autonomous infrastructure
 
